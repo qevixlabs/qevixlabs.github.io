@@ -1,0 +1,4 @@
+# Authorized Sellers for Apps — https://support.google.com/admob/answer/9363762
+# AdMob crawls this file from the hostname of the developer website named in the
+# Play listing, which is why it sits at the root of qevixlabs.github.io.
+google.com, pub-4483991085473763, DIRECT, f08c47fec0942fa0

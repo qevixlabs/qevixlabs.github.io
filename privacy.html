@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Money Tracker — Privacy Policy</title>
+<meta name="description" content="How My Money Tracker handles your data: it stays on your phone. There is no account and no server.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy — My Money Tracker</h1>
+  <p class="lede">Effective 4 August 2026 · Qevix Labs</p>
+</header>
+
+<div class="card">
+  <p><strong>The short version.</strong> My Money Tracker keeps your financial records in a
+  database on your own phone. There is no account to create, no server to sign in
+  to, and nothing you type into the app is ever sent to us — we have no way of
+  reading it. The app talks to the internet for exactly three things, listed
+  below, and none of them carry your figures.</p>
+</div>
+
+<h2>Who this is about</h2>
+<p>My Money Tracker ("the app") is an Android application published by Qevix Labs
+("we", "us"), with the package name <code>com.qevixlabs.mywallet</code>. This
+policy covers that app and nothing else.</p>
+
+<h2>What the app stores, and where</h2>
+<p>Everything you enter — accounts, balances, payments, loans, goals, reminders
+and settings — is written to a private database inside the app's own storage on
+your device. It is not uploaded, synced, mirrored or backed up to us or to
+anyone else.</p>
+<p>Android's own "Auto Backup" is <strong>deliberately turned off</strong> in the
+app. Left at its default it would copy the whole database to your Google Drive
+without asking, which would contradict everything above.</p>
+
+<h3>Backups you make yourself</h3>
+<p>The app can write a backup as a JSON file to a folder you choose with your
+phone's file picker, either on demand or on a schedule you set. That file is
+yours: we never see it. If you choose a folder belonging to a cloud service,
+your data goes wherever that service takes it — that is your decision and their
+privacy policy, not ours.</p>
+
+<h2>What leaves your phone</h2>
+<table>
+  <tr><th>What</th><th>Why</th><th>What is sent</th></tr>
+  <tr>
+    <td>Exchange rates</td>
+    <td>Converting between currencies</td>
+    <td>A currency code (e.g. "USD"). No amounts, no identifiers. Fetched from
+    the public jsDelivr CDN and, as a fallback, open.er-api.com.</td>
+  </tr>
+  <tr>
+    <td>Advertising</td>
+    <td>The app is free and shows an occasional full-screen ad</td>
+    <td>Handled by Google AdMob. See below.</td>
+  </tr>
+  <tr>
+    <td>Update check</td>
+    <td>Only in the copy distributed from GitHub</td>
+    <td>A request to GitHub for the latest published version number. The version
+    installed from Google Play does not do this — Play updates it.</td>
+  </tr>
+</table>
+<p>There is no analytics, no crash reporting, no tracking pixel and no
+advertising or marketing profile built by us. We collect nothing.</p>
+
+<h2>Advertising</h2>
+<p>The app shows ads through <strong>Google AdMob</strong>. Google's SDK may
+collect and use an <strong>advertising identifier</strong> and related device and
+usage information in order to serve and measure ads. This is Google's
+processing, under Google's terms, and we receive none of your financial data
+through it — only aggregate earnings figures.</p>
+<ul>
+  <li>How Google uses data from apps that use its services:
+    <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+  <li>Google's privacy policy:
+    <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+</ul>
+<p>You can reset or delete your advertising ID at any time in
+<em>Settings → Google → Ads</em> on your phone. Where the law requires it (the
+EEA and the UK), the app asks for your consent before personalised ads are
+shown, and you can change that answer later.</p>
+
+<h2>Permissions, and what each is for</h2>
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Internet, network state</td><td>Exchange rates, ads, and the update check</td></tr>
+  <tr><td>Notifications</td><td>The daily reminder about payments that are due, if you switch it on</td></tr>
+  <tr><td>Biometric / device credential</td><td>The optional app lock. The app never sees your fingerprint or PIN — it asks Android whether it is you</td></tr>
+  <tr><td>Advertising ID</td><td>Added by the Google AdMob SDK, as described above</td></tr>
+  <tr><td>Install packages</td><td><strong>Only in the GitHub build</strong>, so it can hand a downloaded update to Android's installer, which still asks you to confirm. The Google Play build does not have this permission</td></tr>
+</table>
+
+<h2>Children</h2>
+<p>My Money Tracker is not directed to children. It is intended for people aged 18 and
+over and we do not knowingly collect anything from a child.</p>
+
+<h2>Deleting your data</h2>
+<p>Because your data lives only on your phone, you are the only one who can
+delete it — and you can, completely:</p>
+<ul>
+  <li><strong>Settings → Start over</strong> inside the app erases every record
+  and every preference and returns the app to how it arrived.</li>
+  <li><strong>Uninstalling</strong> the app removes its database with it.</li>
+</ul>
+<p>Neither leaves a copy anywhere else, because there was never a copy anywhere
+else. Backup files you made yourself are yours to delete.</p>
+
+<h2>Security</h2>
+<p>The database sits in the app's private storage, which other apps cannot read.
+You can add an app lock that uses your phone's own fingerprint or PIN. As with
+any app, someone who can unlock your phone can open it — so keep your phone
+locked, and keep your own backups safe.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this changes, the new version appears on this page with a new effective
+date. Anything that materially changes what leaves your phone will also be
+described in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Questions, or a request about your data:
+<a href="mailto:qevixlabs@gmail.com">qevixlabs@gmail.com</a>.</p>
+
+<footer>
+  <p>Qevix Labs · <a href="./">Home</a> ·
+  <a href="https://github.com/qevixlabs/MyWallet">Source on GitHub</a></p>
+</footer>
+
+</div>
+</body>
+</html>
